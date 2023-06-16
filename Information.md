@@ -1,4 +1,4 @@
-# Process
+# What was the process?
 **1.** Created a 2D drawing of the metal panel
 * The drawing was used to figure out the placements and lengths of the aluminum extrusion
 

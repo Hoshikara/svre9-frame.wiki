@@ -1,5 +1,5 @@
 # MISUMI
-Through MISUMI, you can order aluminum extrusion cut to specific lengths with a variety of alterations. For this project, the important alteration is end tapping since the top panel is secured to the frame by screws. Here is a breakdown of quantities and part numbers which can be entered on their [site](https://us.misumi-ec.com/) to pull up the exact part I used:
+Through MISUMI, you can order aluminum extrusion cut to specific lengths with a variety of alterations. For this project, the important alteration is end tapping since the top panel is secured to the frame by screws. Here is a breakdown of quantities and part numbers which can be entered [on their site](https://us.misumi-ec.com/) to pull up the exact part used:
 
 Qty|Part Number|Description
 ---|-----------|-------

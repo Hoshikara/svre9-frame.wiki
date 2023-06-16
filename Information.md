@@ -14,11 +14,20 @@
 * The metal plate and acrylic plate are secured to the frame with 6 M5 screws, pictured [here](https://github.com/Hoshikara/svre9-frame/blob/main/images/complete_01.jpg?raw=true)
 * 4 of the 6 press fit studs in the metal panel are fixed to the [outer brackets](https://github.com/Hoshikara/svre9-frame/blob/main/images/complete_02.jpg?raw=true) using a nut and washer
 
+# What are the cons of doing something like this?
+* Cost
+* Decreased resale value
+* Increased weight
+* Increased noise since the frame is open
+
 # Why aluminum extrusion?
 It seemed like a relatively cheap way to build a sturdy metal frame to my specifications. These are some very helpful videos about what aluminum extrusion is and how to work with it:
 [1](https://www.youtube.com/watch?v=L2hWexf1xzM)
 [2](https://www.youtube.com/watch?v=L2hWexf1xzM)
 For this project I used 20 series aluminum extrusion, specifically 2020 (20x20mm profile) and 2080 (20x80mm profile).
+
+# Is 20 series enough?
+I believe the frame is sturdy/rigid enough for this application and any thicker would be overkill and expensive.
 
 # Why the 2080 pieces?
 I chose to make the frame 80mm tall since it leaves 60mm of internal height clearance, the bottom beams taking up 20mm. The 2080 pieces are indeed heavier than making a face out of four pieces, but I didn't have worry about constructing such faces properly and it ended up being cheaper.
@@ -37,3 +46,9 @@ I didn't find out until after the fact that the official acrylic panel is counte
 
 # Is it necessary to countersink/bore?
 Not exactly, but you might find it uncomfortable running into exposed screw heads since they're so close to the buttons.
+
+# Would this work for other controllers?
+This would not work for a YuanCon or FAUCETWO for a few reasons such as:
+* Lower placement of the START button
+* No metal plate
+* No space around the edges of acrylic panels to secure to a frame

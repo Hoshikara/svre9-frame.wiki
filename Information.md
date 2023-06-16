@@ -10,6 +10,6 @@
 * All acrylic plate holes are countersunk M5 (enlarged from M4)
 
 **4.** Assembled the frame using parts from MISUMI and Amazon
-* [Detailed parts list](placeholder)
+* [Detailed parts list](https://github.com/Hoshikara/svre9-frame/wiki/Parts-List)
 * The metal plate and acrylic plate are secured to the frame with 6 M5 screws, pictured [here](https://github.com/Hoshikara/svre9-frame/blob/main/images/complete_01.jpg?raw=true)
 * 4 of the 6 press fit studs in the metal panel are fixed to the [outer brackets](https://github.com/Hoshikara/svre9-frame/blob/main/images/complete_02.jpg?raw=true) using a nut and washer

@@ -20,3 +20,5 @@ Qty|Item|Notes
 4|M4 nut and washer|For securing corner brackets
 -|Power drill|Get a metric drill bit set if you don't have one
 -|M5 countersink drill bit|You can use a counterbore bit instead, but find suitable screws
+-|Metal file|Optional but highly recommended to clean up metal plate holes so they do not scratch the acrylic panel
+-|M6 chucking reamer|Optional to clean up metal plate holes

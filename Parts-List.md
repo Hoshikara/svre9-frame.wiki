@@ -10,3 +10,13 @@ Qty|Part Number|Description
 1|HFS5-2020-524|The long rear piece that the other two threaded posts sit on top of
 2|HFS5-2080-314|The two side pieces that the four brackets attach to
 4|HCBV5-SET|The four brackets that the four press fit studs go through
+
+# Other
+Qty|Item|Notes
+---|-----------|-------
+28|Corner bracket set|For 20 series aluminum extrusion
+4|M5x12 countersink hex screw|Top and center screws
+2|M5x8 countersink hex screw|Bottom two screws
+4|M4 nut and washer|For securing corner brackets
+-|Power drill|Get a metric drill bit set if you don't have one
+-|M5 countersink drill bit|You can use a counterbore bit instead, but find suitable screws

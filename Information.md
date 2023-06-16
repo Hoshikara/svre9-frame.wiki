@@ -24,6 +24,7 @@
 It seemed like a relatively cheap way to build a sturdy metal frame to my specifications. These are some very helpful videos about what aluminum extrusion is and how to work with it:
 [1](https://www.youtube.com/watch?v=L2hWexf1xzM)
 [2](https://www.youtube.com/watch?v=L2hWexf1xzM)
+
 For this project I used 20 series aluminum extrusion, specifically 2020 (20x20mm profile) and 2080 (20x80mm profile).
 
 # Is 20 series enough?

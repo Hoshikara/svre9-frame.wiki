@@ -20,11 +20,11 @@ The case is actually quite rigid despite being plastic, but it is still plastic 
 ### DJ Dao SVRE9
 As this controller is intended to be a NEMSYS deck recreation, it includes a 1mm thick metal plate. This does contribute positively to button feel, but the case itself seems to be made out of a slightly soft and flexible wood. Under the acrylic and metal plate, the large face of the case may flex at the center as it is only supported at the edges.
 
-# What is special about VM cabinets?
+# What seems to be special about VM cabinets?
 Take a look at these pictures of the inside of a VM cabinet:
-[1](https://github.com/Hoshikara/svre9-frame/blob/main/images/vm_internals_01.jpg)
-[2](https://github.com/Hoshikara/svre9-frame/blob/main/images/vm_internals_02.jpg)
-[3](https://github.com/Hoshikara/svre9-frame/blob/main/images/vm_internals_03.jpg)
+[1](https://github.com/Hoshikara/svre9-frame/blob/main/images/vm_internals_01.jpg?raw=true)
+[2](https://github.com/Hoshikara/svre9-frame/blob/main/images/vm_internals_02.jpg?raw=true)
+[3](https://github.com/Hoshikara/svre9-frame/blob/main/images/vm_internals_03.jpg?raw=true)
 
 Like a NEMSYS cabinet, the acrylic and metal panel are still secured by the edges to the wood cutout. But unlike a NEMSYS cabinet and every controller on the market, it has a center brace that is attached by the two screws directly below the START button. This center brace seems to eliminate any potential panel flex and provides the rigidity that controllers and NEMSYS cabinets lack.
 
